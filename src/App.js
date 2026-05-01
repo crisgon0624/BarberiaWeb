@@ -1,25 +1,16 @@
-import logo from './logo.svg';
+import React from 'react';
 import './App.css';
+import MenuPrincipal from './components/MenuPrincipal'; // Importamos el menú que crearemos
 
+/**
+ * COMPONENTE PRINCIPAL: App
+ * Este archivo actúa como el contenedor de nuestro Front-end. 
+ */
 function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    return (
+      <div className="App">    
+      {/*Llamamos al componente del menú principal */}
+      <MenuPrincipal />
+      </div>
+    );
 }
-
-export default App;
