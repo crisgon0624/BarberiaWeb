@@ -1,0 +1,180 @@
+/* Fondo general de la barbería con desenfoque */
+.agendar-wrapper {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  background-color: #0c0c0c;
+  background-image: url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?q=80&w=1920');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+  padding: 40px 20px;
+}
+
+.agendar-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 1;
+}
+
+.agendar-contenido {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 580px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Botón Volver */
+.volver-btn-agendar {
+  background: none;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+  align-self: flex-start;
+}
+
+/* Tarjeta contenedora oscura */
+.tarjeta-central-agendar {
+  background-color: #111111;
+  border-radius: 10px;
+  padding: 30px 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+  border: 1px solid #222222;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.titulo-agendar {
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.8rem;
+  margin-top: 0;
+  margin-bottom: 25px;
+  font-weight: bold;
+}
+
+/* Estructura del formulario */
+.formulario-agendar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.fila-formulario {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+}
+
+.grupo-campo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.grupo-campo.ancho-completo {
+  width: 100%;
+}
+
+/* Etiquetas */
+.grupo-campo label {
+  color: #888888;
+  font-size: 0.85rem;
+}
+
+/* Inputs grises redondeados */
+.grupo-campo select,
+.grupo-campo input[type="date"],
+.grupo-campo textarea {
+  background-color: #dddddd;
+  color: #000000;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  font-family: Arial, sans-serif;
+  outline: none;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.grupo-campo textarea {
+  resize: none;
+}
+
+/* Botón azul Guardar */
+.boton-contenedor-agendar {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+.btn-guardar-agendar {
+  background-color: #007bff;
+  color: #ffffff;
+  border: none;
+  padding: 10px 45px;
+  font-size: 1rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 123, 255, 0.3);
+}
+
+.btn-guardar-agendar:hover {
+  background-color: #0056b3;
+}
+
+/* Caja blanca inferior */
+.resumen-cita-container {
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.resumen-cita-container h3 {
+  color: #000000;
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  border-bottom: 1px solid #dddddd;
+  padding-bottom: 8px;
+}
+
+.resumen-linea {
+  display: flex;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+  color: #333333;
+}
+
+.resumen-linea strong {
+  width: 90px;
+  color: #000000;
+}
+
+.resumen-linea span {
+  color: #222222;
+}
