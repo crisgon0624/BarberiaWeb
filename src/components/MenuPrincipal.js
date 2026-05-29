@@ -1,5 +1,7 @@
 import React from 'react';
 import '../App.css';
+// Importamos la imagen de fondo de la barbería para el menú
+import fondoBarberia from '../assets/barberia.jpg'; 
 
 // Recibimos 'alSeleccionarModulo' desde App.js
 function MenuPrincipal({ alSeleccionarModulo }) {
@@ -28,11 +30,16 @@ function MenuPrincipal({ alSeleccionarModulo }) {
     };
 
     return (
-        <div className="fondo-gris">
+        /* Inyectamos la imagen 'barberia.jpg' dinámicamente como fondo del contenedor principal */
+        <div 
+            className="fondo-gris" 
+            style={{ backgroundImage: `url(${fondoBarberia})` }}
+        >
             <h1 className="titulo-principal">Menú Principal</h1>
             <div className="menu-grid">
                
                 {opciones.map((opcion) => {
+                    // Validamos cuáles son los tres módulos habilitados para esta entrega
                     const esActivo = opcion.id === 'catalogo' || opcion.id === 'servicios' || opcion.id === 'agendar';
                     
                     return (
@@ -40,6 +47,7 @@ function MenuPrincipal({ alSeleccionarModulo }) {
                             key={opcion.id} 
                             className="menu-card" 
                             onClick={() => manejarClic(opcion.id)}
+                            /* Si el módulo está activo muestra la mano, si no, el cursor normal */
                             style={{ cursor: esActivo ? 'pointer' : 'default' }}
                         >
                             <div className="contenedor-icono">
@@ -59,4 +67,3 @@ function MenuPrincipal({ alSeleccionarModulo }) {
 }
 
 export default MenuPrincipal;
-

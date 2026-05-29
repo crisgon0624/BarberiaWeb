@@ -1,14 +1,31 @@
 /* Estilos generales del fondo */
 .fondo-gris {
-  background-color: #1a1a1a; /* Fondo oscuro tipo barbería */
+  width: 100%;
   min-height: 100vh;
-  padding: 40px 20px;
-  text-align: center;
-  color: white;
-}
+  
+  /* ESTO EVITA QUE SE RECOLECCIONE O SE DUPLIQUE */
+  background-repeat: no-repeat;
+  
+  /* ESTO CENTRA LA IMAGEN PERFECTAMENTE */
+  background-position: center;
+  
+  /* ESTO OBLIGA A LA IMAGEN A CUBRIR TODA LA PANTALLA SIN DEFORMARSE */
+  background-size: cover;
+  
+  /* ESTO HACE QUE EL FONDO SE QUEDE FIJO AL HACER SCROLL */
+  background-attachment: fixed;
 
+  /* Mantiene los estilos de ordenamiento que ya tenías */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 20px;
+  box-sizing: border-box;
+}
 .titulo-principal {
-  color: #d4af37; /* Dorado para el título */
+  color: #ffffff; /* Dorado para el título */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
   font-size: 2.5rem;
   margin-bottom: 40px;
   text-transform: uppercase;
@@ -27,6 +44,7 @@
 
 /* Estilo de cada Tarjeta */
 .menu-card {
+  color: #ffffff !important;
   background: #2c2c2c; /* Gris oscuro para las tarjetas */
   border: 1px solid #444;
   border-radius: 15px;
@@ -37,6 +55,8 @@
   flex-direction: column;
   align-items: center;
   justify-content: center;
+  text-align: center;   /* Centra el texto horizontalmente */
+  margin: 10px 0 0 0;
 }
 
 /* Efecto al pasar el mouse por la tarjeta */
