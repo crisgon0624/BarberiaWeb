@@ -6,7 +6,7 @@ function CatalogoCortes({ volver }) {
   const [busqueda, setBusqueda] = useState("");
 
   useEffect(() => {
-    // Lista de archivos archivos que estab en la carpeta public
+    // Lista de archivos archivos guardados en la carpeta public
     const datosCortes = [
       { id: 1, nombre: "Fade", imagen: "/fade.jpg" },
       { id: 2, nombre: "Taper", imagen: "/Taper.jpg" },

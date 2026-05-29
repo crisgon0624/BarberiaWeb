@@ -42,15 +42,16 @@
   padding: 8px 16px;
   border-radius: 4px;
   cursor: pointer;
-  margin-bottom: 20px;
+  margin-bottom: 40px;
   font-size: 0.9rem;
+  align-self: flex-start;
 }
 
 .titulo-seccion {
   color: #ffffff;
   font-size: 2rem;
   font-weight: bold;
-  margin-bottom: 20px;
+  margin-bottom: 30px;
   text-align: center;
   font-family: Arial, sans-serif;
 }

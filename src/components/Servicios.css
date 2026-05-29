@@ -45,13 +45,14 @@
 .volver-btn-servicios {
   background-color: #222222;
   color: #ffffff;
-  border: 1px solid #444444;
-  padding: 8px 16px;
+  border: none;
+  padding: 4px 16px;
   border-radius: 4px;
   cursor: pointer;
   margin-bottom: 20px;
   font-size: 0.9rem;
   transition: background 0.2s;
+  align-self: flex-start;
 }
 
 .volver-btn-servicios:hover {
@@ -64,7 +65,7 @@
   width: 100%;
   border-radius: 12px;
   padding: 35px 25px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.7);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
   border: 1px solid #222222;
   display: flex;
   flex-direction: column;

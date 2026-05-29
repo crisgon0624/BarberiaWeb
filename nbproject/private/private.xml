@@ -3,11 +3,14 @@
     <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
     <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
         <group>
-            <file>file:/C:/Users/KELY/barberianet-frontend/src/App.css</file>
+            <file>file:/C:/Users/KELY/barberianet-frontend/src/components/AgendarCita.css</file>
             <file>file:/C:/Users/KELY/barberianet-frontend/src/App.js</file>
             <file>file:/C:/Users/KELY/barberianet-frontend/src/components/MenuPrincipal.js</file>
+            <file>file:/C:/Users/KELY/barberianet-frontend/src/components/Servicios.js</file>
+            <file>file:/C:/Users/KELY/barberianet-frontend/src/components/Servicios.css</file>
+            <file>file:/C:/Users/KELY/barberianet-frontend/src/components/CatalogoCortes.css</file>
+            <file>file:/C:/Users/KELY/barberianet-frontend/src/components/CatalogoCortes.js</file>
             <file>file:/C:/Users/KELY/barberianet-frontend/src/components/AgendarCita.js</file>
-            <file>file:/C:/Users/KELY/barberianet-frontend/src/index.js</file>
         </group>
     </open-files>
 </project-private>

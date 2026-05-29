@@ -16,10 +16,6 @@ function Servicios({ volver }) {
     setServicios(datosServicios);
   }, []);
 
-  const handleGuardar = () => {
-    alert("¡Servicios seleccionados guardados!");
-  };
-
   return (
     <div className="servicios-wrapper">
       {/* Fondo oscuro con desenfoque */}
@@ -45,13 +41,6 @@ function Servicios({ volver }) {
                 <span className="servicio-txt-precio">{servicio.precio}</span>
               </div>
             ))}
-          </div>
-
-          {/* Botón azul Guardar */}
-          <div className="boton-contenedor-servicios">
-            <button onClick={handleGuardar} className="btn-guardar-servicios">
-              Guardar
-            </button>
           </div>
 
         </div>
